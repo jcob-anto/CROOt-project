@@ -1,0 +1,29 @@
+
+> ai-recruiting-platform@0.1.0 build
+> next build
+
+▲ Next.js 16.1.6 (Turbopack)
+- Environments: .env
+
+⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+  Creating an optimized production build ...
+
+> Build error occurred
+Error: Turbopack build failed with 1 errors:
+./src/actions/upload-resume.ts:7:1
+Module not found: Can't resolve 'pdf-parse/lib/pdf-parse.js'
+[0m [90m  5 |[39m [36mimport[39m { revalidatePath } [36mfrom[39m [32m"next/cache"[39m
+ [90m  6 |[39m [90m// @ts-ignore[39m
+[31m[1m>[22m[39m[90m  7 |[39m [36mimport[39m pdf [36mfrom[39m [32m"pdf-parse/lib/pdf-parse.js"[39m
+ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m  8 |[39m
+ [90m  9 |[39m [36mconst[39m [33mSKILL_KEYWORDS[39m [33m=[39m [
+ [90m 10 |[39m     [32m"React"[39m[33m,[39m [32m"Next.js"[39m[33m,[39m [32m"TypeScript"[39m[33m,[39m [32m"JavaScript"[39m[33m,[39m [32m"Node.js"[39m[33m,[39m [32m"Python"[39m[33m,[39m [32m"Java"[39m[33m,[39m [32m"C++"[39m[33m,[39m [32m"AWS"[39m[33m,[39m [32m"Docker"[39m[33m,[39m [32m"Kubernetes"[39m[33m,[39m [32m"SQL"[39m[33m,[39m [32m"PostgreSQL"[39m[33m,[39m [32m"MongoDB"[39m[33m,[39m [32m"Tailwind"[39m[33m,[39m [32m"Git"[39m[33m,[39m [32m"AI"[39m[33m,[39m [32m"Machine Learning"[39m[33m,[39m [32m"Data Analysis"[39m[33m,[39m [32m"Project Management"[39m[33m,[39m [32m"Communication"[39m[33m,[39m [32m"Leadership"[39m[0m
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+    at <unknown> (./src/actions/upload-resume.ts:7:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
